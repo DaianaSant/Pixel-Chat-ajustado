@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pixel Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop>
+        <source src="video/Blue Gradient Minimalist Welcome  Video .mp4" type="video/mp4">
+    </video>
+
+    <div class="chat-container">
+        <button id="menu-toggle-button" class="menu-toggle-button">☰ Menu</button>
+        <div id="sidebar" class="sidebar">
+            <button id="history-button" class="menu-button">Histórico de Mensagens</button>
+            <button id="new-chat-button" class="menu-button">Novo Chat</button>
+            <button id="topic-webdev-button" class="menu-button">Curiosidade sobre Programação Web</button>
+            <button id="topic-anime-button" class="menu-button">Curiosidade sobre Anime</button>
+        </div>
+
+        <h1>Pixel Chat</h1>
+        <div id="conversation-display" class="conversation-display"></div>
+        <div id="choices-area" class="choices-area"></div>
+        <button id="restart-button" class="action-button">Reiniciar Conversa</button>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+
+        <div id="history-modal" class="modal">
+            <div class="modal-content">
+                <h2>Histórico de Mensagens</h2>
+                <div id="history-display" class="history-display"></div>
+                <button id="close-history-btn" class="action-button">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
